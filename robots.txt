@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/g-k-brothers-plumbing-and-hvac-peoria/sitemap.xml
+Sitemap: https://local-business-guides.github.io/g-k-brothers-plumbing-and-hvac-peoria/news-sitemap.xml
